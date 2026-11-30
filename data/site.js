@@ -320,25 +320,25 @@ window.raivData = {
           "AI Vision-Based Defect Detection and Dimensional Inspection System for Intelligent Quality Management in Plastic Injection Molding Processes",
       },
     },
-   {
-      imageSrc: "assets/사진/프로젝트사진/금오공대.png",
-      imageAlt: {
-        korean: "국립금오공과대학교 캠퍼스 전경",
-        english: "Kumoh National Institute of Technology campus",
-      },
-      korean: {
-        heading: "인공지능혁신인재양성사업(AX대학원)",
-        role: "참여",
-        period: "2026.09 - 2032.08",
-        fundingSource: "과학기술정보통신부",
-      },
-      english: {
-        heading: "AI Innovation Human Resource Development Program (AX Graduate School)",
-        role: "Participant",
-        period: "2026.09 - 2032.08",
-        fundingSource: "Ministry of Science and ICT",
-      },
-    },    
+  //  {
+  //     imageSrc: "assets/사진/프로젝트사진/금오공대.png",
+  //     imageAlt: {
+  //       korean: "국립금오공과대학교 캠퍼스 전경",
+  //       english: "Kumoh National Institute of Technology campus",
+  //     },
+  //     korean: {
+  //       heading: "인공지능혁신인재양성사업(AX대학원)",
+  //       role: "참여",
+  //       period: "2026.09 - 2032.08",
+  //       fundingSource: "과학기술정보통신부",
+  //     },
+  //     english: {
+  //       heading: "AI Innovation Human Resource Development Program (AX Graduate School)",
+  //       role: "Participant",
+  //       period: "2026.09 - 2032.08",
+  //       fundingSource: "Ministry of Science and ICT",
+  //     },
+  //   },    
     {
       imageSrc: "assets/사진/프로젝트사진/부트캠프.jpg",
       imageAlt: {
@@ -940,10 +940,11 @@ window.raivData = {
         title: "Open Positions",
         layout: "positions",
         items: [
-          "Undergraduate Researchers",
-          "Integrated B.S.-M.S. Students",
-          "M.S. Students",
-          "Ph.D. Students",
+          "Postdoctoral Researcher",
+          // "Undergraduate Researchers",
+          // "Integrated B.S.-M.S. Students",
+          // "M.S. Students",
+          // "Ph.D. Students",
         ],
       },
       {
