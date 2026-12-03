@@ -189,9 +189,15 @@
       (section.paragraphs || []).forEach((paragraph) => {
         const node = make("p");
         if (Array.isArray(paragraph)) {
-          paragraph.forEach((part) => node.append(
-            part.href ? link(part.text, part.href, "text-link") : document.createTextNode(part.text)
-          ));
+          paragraph.forEach((part) => {
+            let content = part.href ? link(part.text, part.href, "text-link") : document.createTextNode(part.text);
+            if (part.strong) {
+              const strong = make("strong", part.accent ? "join-text-accent" : null);
+              strong.append(content);
+              content = strong;
+            }
+            node.append(content);
+          });
         } else {
           node.textContent = paragraph;
         }
