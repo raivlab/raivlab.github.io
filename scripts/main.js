@@ -51,6 +51,7 @@
   renderPageTitles();
   renderPageActions();
   renderHomeHero();
+  site.renderHomePartners?.();
   renderSectionHeadings();
   renderFacts();
   renderLinks();

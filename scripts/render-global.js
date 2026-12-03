@@ -139,11 +139,41 @@
     });
   };
 
+  const renderHomePartners = () => {
+    renderEach('[data-render="home-partners"]', (target) => {
+      (data.homePartners || []).forEach((group, index) => {
+        const rows = (group.rows || []).filter((row) => row.length);
+        if (!rows.length) return;
+        const section = make("section", "home-partner-group");
+        const heading = make("h2", null, group.title);
+        heading.id = `home-partners-${index}`;
+        section.setAttribute("aria-labelledby", heading.id);
+        section.append(heading);
+        rows.forEach((row) => {
+          const list = make("ul", "home-partner-logos");
+          row.forEach((partner) => {
+            const item = make("li");
+            const logo = make("img");
+            logo.src = partner.src;
+            logo.alt = partner.name;
+            logo.loading = "lazy";
+            logo.decoding = "async";
+            item.append(logo);
+            list.append(item);
+          });
+          section.append(list);
+        });
+        target.append(section);
+      });
+    });
+  };
+
   Object.assign(site, {
     renderHeader,
     renderPageTitles,
     renderPageActions,
     renderHomeHero,
+    renderHomePartners,
     renderSectionHeadings,
     renderFacts,
     renderLinks,

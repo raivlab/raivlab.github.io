@@ -28,6 +28,7 @@ Editable lab content lives in `data/site.js`:
 - albums
 - Join page Korean/English copy
 - funded project Korean/English copy and images
+- homepage support and collaboration logos (`homePartners`), grouped independently from project logos
 - contact information and map URL
 
 The HTML files provide page structure. The renderer files in `scripts/` read `data/site.js` and fill repeated content into elements marked with `data-render`.
@@ -47,6 +48,8 @@ partnerLogos: [
 ```
 
 Replace the example name and path with the actual institution and image file. Logos appear in a single row on the right side of the card footer, aligned with the news icons on the left, in both languages. On narrow screens the footer scrolls horizontally instead of wrapping. Image proportions are preserved, and hovering or keyboard focus immediately displays the institution name. Clicking a logo with an `href` opens the institution homepage in a new tab; logos without an `href` remain unlinked. Empty lists show no logo area; entries missing a name or source are skipped, and only the first seven valid entries are displayed.
+
+Homepage logos are configured separately in `homePartners`. Each group's `rows` contains one array per intended row. Move a logo entry between these arrays to change its row, or add another array to start a new row. The collaboration group currently separates universities/research institutions from companies. On narrow screens each configured row may wrap further, but separate rows never merge. Homepage logos are images only, with no links or hover labels; use `name` and `src` for each entry.
 
 ## Code Structure
 

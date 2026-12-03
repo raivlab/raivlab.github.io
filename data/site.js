@@ -213,6 +213,44 @@ window.raivData = {
       href: "mailto:mhjeon@kumoh.ac.kr",
     },
   ],
+  homePartners: [
+    {
+      title: "Supported by",
+      rows: [
+        // 지원기관 — 배열 하나가 한 줄입니다.
+        [
+          { name: "한국연구재단", src: "assets/공동연구기관/한국연구재단.png" },
+          { name: "한국산업기술기획평가원 (KEIT)", src: "assets/공동연구기관/keit.png" },
+          { name: "교육부", src: "assets/공동연구기관/교육부.png" },
+          { name: "산업통상부", src: "assets/공동연구기관/산업부.jpg" },
+        ],
+      ],
+    },
+    {
+      title: "In collaboration with",
+      rows: [
+        // 대학·연구기관
+        [
+          { name: "서울대학교 (김아영 교수님)", src: "assets/공동연구기관/서울대.png" },
+          { name: "UIUC (김주형 교수님)", src: "assets/공동연구기관/uiuc.png" },
+          { name: "경북대학교 (신영식 교수님)", src: "assets/공동연구기관/경북대.png" },
+          { name: "인하대학교 (조영근 교수님)", src: "assets/공동연구기관/인하대.png" },
+          { name: "대구경북과학기술원 (김기섭 교수님)", src: "assets/공동연구기관/dgist.png" },
+          { name: "한국기계연구원", src: "assets/공동연구기관/기계연.png" },
+        ],
+        // 기업
+        [
+          { name: "삼성중공업", src: "assets/공동연구기관/삼성중공업.png" },
+          { name: "클로봇", src: "assets/공동연구기관/클로봇.png" },
+          { name: "티로보틱스", src: "assets/공동연구기관/trobotics.png" },
+          { name: "범한유니솔루션", src: "assets/공동연구기관/범한.png" },
+          { name: "SNS", src: "assets/공동연구기관/sns.png" },
+          { name: "엘레트리", src: "assets/공동연구기관/엘레트리.png" },
+          { name: "프리딕션", src: "assets/공동연구기관/프리딕션.png" },
+        ],
+      ],
+    },
+  ],
   fundedProjects: [
     {
       imageSrc: "assets/사진/프로젝트사진/기본연구.png",
