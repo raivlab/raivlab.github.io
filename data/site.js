@@ -217,9 +217,10 @@ window.raivData = {
     {
       imageSrc: "assets/사진/프로젝트사진/기본연구.png",
       // Temporary lab logos for layout preview; replace with collaborating institution logos.
-      // partnerLogos: [
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      // ],
+      partnerLogos: [
+        { name: "서울대학교 (김아영 교수님)", src: "assets/공동연구기관/서울대.png", href: "https://rpm.snu.ac.kr/" },
+        { name: "UIUC (김주형 교수님)", src: "assets/공동연구기관/uiuc.png", href: "https://publish.illinois.edu/kimlab2020/" },
+      ],
       imageAlt: {
         korean: "능동적 시각-촉각 융합 기반 도구 조작 연구 개념도",
         english: "Core Research Program visual",
