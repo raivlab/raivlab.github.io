@@ -186,7 +186,17 @@
     (joinPage.sections || []).forEach((section) => {
       const sectionNode = make("section", "join-section");
       sectionNode.append(make("h3", null, section.title));
-      (section.paragraphs || []).forEach((paragraph) => sectionNode.append(make("p", null, paragraph)));
+      (section.paragraphs || []).forEach((paragraph) => {
+        const node = make("p");
+        if (Array.isArray(paragraph)) {
+          paragraph.forEach((part) => node.append(
+            part.href ? link(part.text, part.href, "text-link") : document.createTextNode(part.text)
+          ));
+        } else {
+          node.textContent = paragraph;
+        }
+        sectionNode.append(node);
+      });
       if ((section.items || []).length) sectionNode.append(renderJoinItems(section));
       if (section.ctaHref && section.ctaLabel) {
         sectionNode.append(link(section.ctaLabel, section.ctaHref, "button button-primary"));
@@ -291,6 +301,7 @@
       copy.append(row);
     });
 
+    const footer = make("div", "funded-project-footer");
     if (project.newsLinks?.length) {
       const newsLinks = make("div", "inline-links");
       project.newsLinks.forEach((href, index) => {
@@ -307,7 +318,7 @@
         newsLink.append(icon);
         newsLinks.append(newsLink);
       });
-      copy.append(newsLinks);
+      footer.append(newsLinks);
     }
 
     const figure = make("figure", "funded-project-figure");
@@ -319,6 +330,38 @@
     image.decoding = "async";
     figure.append(image);
     card.append(copy, figure);
+
+    const partners = (project.partnerLogos || []).filter((partner) => partner?.src && partner?.name).slice(0, 7);
+    if (partners.length) {
+      const logos = make("div", "funded-project-partners");
+      logos.setAttribute("role", "group");
+      logos.setAttribute("aria-label", language === "ko" ? "협력기관" : "Collaborating organizations");
+      partners.forEach((partner) => {
+        const item = partner.href
+          ? link("", partner.href, "funded-project-partner")
+          : make("span", "funded-project-partner");
+        if (partner.href) {
+          item.target = "_blank";
+          item.rel = "noopener noreferrer";
+          item.setAttribute("aria-label", language === "ko"
+            ? `${partner.name} 홈페이지 (새 탭에서 열림)`
+            : `${partner.name} website (opens in a new tab)`);
+        } else {
+          item.tabIndex = 0;
+        }
+        const logo = make("img");
+        logo.src = partner.src;
+        logo.alt = partner.name;
+        logo.loading = "lazy";
+        logo.decoding = "async";
+        const tooltip = make("span", "funded-project-partner-tooltip", partner.name);
+        tooltip.setAttribute("aria-hidden", "true");
+        item.append(logo, tooltip);
+        logos.append(item);
+      });
+      footer.append(logos);
+    }
+    if (footer.children.length) card.append(footer);
     return card;
   };
 

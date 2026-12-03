@@ -38,6 +38,16 @@ Add funded projects to the `fundedProjects` array in `data/site.js`. Each entry 
 
 To add news articles to a funded project, add their URLs to its optional `newsLinks` array. Each URL displays a separate News icon in both languages; the icons wrap onto another line when needed.
 
+Each funded project also accepts a `partnerLogos` array. Add up to seven entries with the institution's `name`, the logo file's `src`, and the institution homepage's `href`, for example:
+
+```javascript
+partnerLogos: [
+  { name: "Institution name", src: "assets/partners/institution-logo.png", href: "https://example.com" },
+],
+```
+
+Replace the example name and path with the actual institution and image file. Logos appear in a single row on the right side of the card footer, aligned with the news icons on the left, in both languages. On narrow screens the footer scrolls horizontally instead of wrapping. Image proportions are preserved, and hovering or keyboard focus immediately displays the institution name. Clicking a logo with an `href` opens the institution homepage in a new tab; logos without an `href` remain unlinked. Empty lists show no logo area; entries missing a name or source are skipped, and only the first seven valid entries are displayed.
+
 ## Code Structure
 
 - `data/site.js` - single source of editable site content

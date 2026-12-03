@@ -216,6 +216,10 @@ window.raivData = {
   fundedProjects: [
     {
       imageSrc: "assets/사진/프로젝트사진/기본연구.png",
+      // Temporary lab logos for layout preview; replace with collaborating institution logos.
+      // partnerLogos: [
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      // ],
       imageAlt: {
         korean: "능동적 시각-촉각 융합 기반 도구 조작 연구 개념도",
         english: "Core Research Program visual",
@@ -239,6 +243,15 @@ window.raivData = {
     },
     {
       imageSrc: "assets/사진/프로젝트사진/RFM.jpg",
+      // Temporary lab logos for layout preview; replace with collaborating institution logos.
+      partnerLogos: [
+        { name: "(주) 클로봇", src: "assets/공동연구기관/클로봇.png", href: "https://clobot.co.kr/" },
+        { name: "(주) 삼성중공업", src: "assets/공동연구기관/삼성중공업.png", href: "https://www.samsungshi.com/" },
+        { name: "한국기계연구원", src: "assets/공동연구기관/기계연.png", href: "https://www.kimm.re.kr/" },        
+        { name: "경북대학교 (신영식 교수님)", src: "assets/공동연구기관/경북대.png", href: "https://romalab.org/" },
+        { name: "인하대학교 (조영근 교수님)", src: "assets/공동연구기관/인하대.png", href: "http://sparo.inha.ac.kr/" },       
+        { name: "대구경북과학기술원 (김기섭 교수님)", src: "assets/공동연구기관/dgist.png", href: "https://team-aprl.github.io/" }, 
+      ],
       newsLinks: [
         "https://n.news.naver.com/article/011/0004678538?sid=101",
         "https://www.newsprime.co.kr/news/article/?no=753588",
@@ -269,6 +282,15 @@ window.raivData = {
     },
     {
       imageSrc: "assets/사진/프로젝트사진/배터리.jpg",
+      // Temporary lab logos for layout preview; replace with collaborating institution logos.
+      partnerLogos: [
+        { name: "(주) 범한유니솔루션", src: "assets/공동연구기관/범한.png", href: "https://bumhanunisol.com/" },
+        { name: "(주) 엘레트리", src: "assets/공동연구기관/엘레트리.png", href: "http://www.eletree.co.kr/" },
+        { name: "(주) SNS", src: "assets/공동연구기관/sns.png", href: "http://sns-at.co.kr/" },
+        { name: "(주) 프리딕션", src: "assets/공동연구기관/프리딕션.png", href: "https://www.prediction.im/" },
+        { name: "(주) 티로보틱스", src: "assets/공동연구기관/trobotics.png", href: "https://www.t-robotics.net/" },
+        { name: "경북대학교 (신영식 교수님)", src: "assets/공동연구기관/경북대.png", href: "https://romalab.org/" }, 
+      ],
       newsLinks: [
         "https://www.kumoh.ac.kr/ko/sub01_05_01.do?mode=view&articleNo=581946",
       ],
@@ -297,6 +319,16 @@ window.raivData = {
     },
     {
       imageSrc: "assets/사진/프로젝트사진/kit-rise.png",
+      // Temporary lab logos for layout preview; replace with collaborating institution logos.
+      // partnerLogos: [
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      // ],
       imageAlt: {
         korean: "KIT-RISE 산학연 공동기술 개발과제 이미지",
         english: "KIT-RISE collaborative technology development project visual",
@@ -341,6 +373,16 @@ window.raivData = {
   //   },    
     {
       imageSrc: "assets/사진/프로젝트사진/부트캠프.jpg",
+      // Temporary lab logos for layout preview; replace with collaborating institution logos.
+      // partnerLogos: [
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
+      // ],
       imageAlt: {
         korean: "부트캠프 이미지",
         english: "Defense AI Bootcamp",
@@ -1024,6 +1066,17 @@ window.raivData = {
             "단순히 연구실에서 새로운 기술을 경험해 보거나, 무엇인가를 배워보고 싶다는 목적만으로 참여하는 것은 권장하지 않습니다.",
             "연구실에서는 주어진 내용을 배우는 것보다, 스스로 연구하고 싶은 문제를 찾고 이를 해결해 나가는 과정이 더 중요합니다.",
             "따라서 특정 연구 주제나 문제에 대한 관심이 분명하고, 무엇을 연구해 보고 싶은가에 대한 명확한 동기와 목표를 가진 학생을 환영합니다.",
+          ],
+        },
+        {
+          title: "졸업 후 진로",
+          paragraphs: [
+            "현재 수행 중인 연구과제의 참여기관과 쌓은 공동연구 경험을 바탕으로 석·박사 학위 취득 후 협력기관으로의 취업 또는 진학 기회를 가질 수 있습니다.",
+            [
+              { text: "협력기관 및 수행 중인 연구과제에 대한 자세한 내용은 " },
+              { text: "Projects 페이지", href: "projects.html" },
+              { text: "에서 확인하실 수 있습니다." },
+            ],
           ],
         },
         {
