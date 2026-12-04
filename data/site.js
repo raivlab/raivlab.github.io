@@ -254,9 +254,9 @@ window.raivData = {
           { name: "삼성중공업", src: "assets/공동연구기관/삼성중공업.png" },
           { name: "클로봇", src: "assets/공동연구기관/클로봇.png" },
           { name: "티로보틱스", src: "assets/공동연구기관/trobotics.png" },
-          { name: "범한유니솔루션", src: "assets/공동연구기관/범한.png" },
-          { name: "SNS", src: "assets/공동연구기관/sns.png" },
+          { name: "범한유니솔루션", src: "assets/공동연구기관/범한.png" },          
           { name: "엘레트리", src: "assets/공동연구기관/엘레트리.png" },
+          { name: "SNS", src: "assets/공동연구기관/sns.png" },
           { name: "프리딕션", src: "assets/공동연구기관/프리딕션.png" },
         ],
       ],
@@ -293,12 +293,12 @@ window.raivData = {
     {
       imageSrc: "assets/사진/프로젝트사진/RFM.jpg",      
       partnerLogos: [
-        { name: "(주) 클로봇", src: "assets/공동연구기관/클로봇.png", href: "https://clobot.co.kr/" },
         { name: "(주) 삼성중공업", src: "assets/공동연구기관/삼성중공업.png", href: "https://www.samsungshi.com/" },
-        { name: "한국기계연구원", src: "assets/공동연구기관/기계연.png", href: "https://www.kimm.re.kr/" },        
+        { name: "(주) 클로봇", src: "assets/공동연구기관/클로봇.png", href: "https://clobot.co.kr/" },                
         { name: "경북대학교 (신영식 교수님)", src: "assets/공동연구기관/경북대.png", href: "https://romalab.org/" },
         { name: "인하대학교 (조영근 교수님)", src: "assets/공동연구기관/인하대.png", href: "http://sparo.inha.ac.kr/" },       
         { name: "대구경북과학기술원 (김기섭 교수님)", src: "assets/공동연구기관/dgist.png", href: "https://team-aprl.github.io/" }, 
+        { name: "한국기계연구원", src: "assets/공동연구기관/기계연.png", href: "https://www.kimm.re.kr/" },        
       ],
       newsLinks: [
         "https://n.news.naver.com/article/011/0004678538?sid=101",
@@ -331,12 +331,13 @@ window.raivData = {
     {
       imageSrc: "assets/사진/프로젝트사진/배터리.jpg",      
       partnerLogos: [
+        { name: "(주) 티로보틱스", src: "assets/공동연구기관/trobotics.png", href: "https://www.t-robotics.net/" },
+        { name: "경북대학교 (신영식 교수님)", src: "assets/공동연구기관/경북대.png", href: "https://romalab.org/" },         
         { name: "(주) 범한유니솔루션", src: "assets/공동연구기관/범한.png", href: "https://bumhanunisol.com/" },
         { name: "(주) 엘레트리", src: "assets/공동연구기관/엘레트리.png", href: "http://www.eletree.co.kr/" },
         { name: "(주) SNS", src: "assets/공동연구기관/sns.png", href: "http://sns-at.co.kr/" },
         { name: "(주) 프리딕션", src: "assets/공동연구기관/프리딕션.png", href: "https://www.prediction.im/" },
-        { name: "(주) 티로보틱스", src: "assets/공동연구기관/trobotics.png", href: "https://www.t-robotics.net/" },
-        { name: "경북대학교 (신영식 교수님)", src: "assets/공동연구기관/경북대.png", href: "https://romalab.org/" }, 
+        
       ],
       newsLinks: [
         "https://www.kumoh.ac.kr/ko/sub01_05_01.do?mode=view&articleNo=581946",
