@@ -228,6 +228,15 @@ window.raivData = {
     },
     {
       title: "In collaboration with",
+      recruiting: {
+        text: [
+          { text: "대학원 진학 시 " },
+          { text: "협력기관으로의 취업 및 진학에 상당한 경쟁력을 확보" },
+          { text: "할 수 있습니다." },
+        ],
+        label: "연구실 지원하기",
+        href: "join.html",
+      },
       rows: [
         // 대학·연구기관
         [
@@ -253,8 +262,7 @@ window.raivData = {
   ],
   fundedProjects: [
     {
-      imageSrc: "assets/사진/프로젝트사진/기본연구.png",
-      // Temporary lab logos for layout preview; replace with collaborating institution logos.
+      imageSrc: "assets/사진/프로젝트사진/기본연구.png",      
       partnerLogos: [
         { name: "서울대학교 (김아영 교수님)", src: "assets/공동연구기관/서울대.png", href: "https://rpm.snu.ac.kr/" },
         { name: "UIUC (김주형 교수님)", src: "assets/공동연구기관/uiuc.png", href: "https://publish.illinois.edu/kimlab2020/" },
@@ -281,8 +289,7 @@ window.raivData = {
       },
     },
     {
-      imageSrc: "assets/사진/프로젝트사진/RFM.jpg",
-      // Temporary lab logos for layout preview; replace with collaborating institution logos.
+      imageSrc: "assets/사진/프로젝트사진/RFM.jpg",      
       partnerLogos: [
         { name: "(주) 클로봇", src: "assets/공동연구기관/클로봇.png", href: "https://clobot.co.kr/" },
         { name: "(주) 삼성중공업", src: "assets/공동연구기관/삼성중공업.png", href: "https://www.samsungshi.com/" },
@@ -320,8 +327,7 @@ window.raivData = {
       },
     },
     {
-      imageSrc: "assets/사진/프로젝트사진/배터리.jpg",
-      // Temporary lab logos for layout preview; replace with collaborating institution logos.
+      imageSrc: "assets/사진/프로젝트사진/배터리.jpg",      
       partnerLogos: [
         { name: "(주) 범한유니솔루션", src: "assets/공동연구기관/범한.png", href: "https://bumhanunisol.com/" },
         { name: "(주) 엘레트리", src: "assets/공동연구기관/엘레트리.png", href: "http://www.eletree.co.kr/" },
@@ -357,17 +363,7 @@ window.raivData = {
       },
     },
     {
-      imageSrc: "assets/사진/프로젝트사진/kit-rise.png",
-      // Temporary lab logos for layout preview; replace with collaborating institution logos.
-      // partnerLogos: [
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      // ],
+      imageSrc: "assets/사진/프로젝트사진/kit-rise.png",      
       imageAlt: {
         korean: "KIT-RISE 산학연 공동기술 개발과제 이미지",
         english: "KIT-RISE collaborative technology development project visual",
@@ -390,38 +386,9 @@ window.raivData = {
         title:
           "AI Vision-Based Defect Detection and Dimensional Inspection System for Intelligent Quality Management in Plastic Injection Molding Processes",
       },
-    },
-  //  {
-  //     imageSrc: "assets/사진/프로젝트사진/금오공대.png",
-  //     imageAlt: {
-  //       korean: "국립금오공과대학교 캠퍼스 전경",
-  //       english: "Kumoh National Institute of Technology campus",
-  //     },
-  //     korean: {
-  //       heading: "인공지능혁신인재양성사업(AX대학원)",
-  //       role: "참여",
-  //       period: "2026.09 - 2032.08",
-  //       fundingSource: "과학기술정보통신부",
-  //     },
-  //     english: {
-  //       heading: "AI Innovation Human Resource Development Program (AX Graduate School)",
-  //       role: "Participant",
-  //       period: "2026.09 - 2032.08",
-  //       fundingSource: "Ministry of Science and ICT",
-  //     },
-  //   },    
+    }, 
     {
       imageSrc: "assets/사진/프로젝트사진/부트캠프.jpg",
-      // Temporary lab logos for layout preview; replace with collaborating institution logos.
-      // partnerLogos: [
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      //   { name: "RAIV Lab", src: "assets/logo-lockup-wide.png", href: "https://raivlab.github.io/" },
-      // ],
       imageAlt: {
         korean: "부트캠프 이미지",
         english: "Defense AI Bootcamp",
@@ -971,7 +938,6 @@ window.raivData = {
     title: "Join RAIV Lab",
     intro: [
       "RAIV Lab develops intelligent robotic systems that perceive, reconstruct, reason about, and interact with complex human-centered environments through vision and embodied AI.",
-      "We welcome motivated undergraduate and graduate students who are eager to advance intelligent robotic systems through 3D perception, multimodal sensing, robot foundation models, and robot manipulation.",
     ],
     sections: [
       {
@@ -999,22 +965,6 @@ window.raivData = {
               "Vision-language-action-based manipulation for real-world robot tasks",
             ],
           },
-        ],
-      },
-      {
-        title: "Research Environment",
-        paragraphs: [
-          "Students participate in the full research process, from exploring research ideas and implementing algorithms to running robot experiments and preparing publications.",
-          "RAIV Lab values reliable research code, reproducible experiments, and collaborative research across robot vision, embodied AI, 3D perception, multimodal sensing, foundation models, and real-world robotic systems.",
-        ],
-      },
-      {
-        title: "What We Expect",
-        items: [
-          "Strong interest in robotics, computer vision, and artificial intelligence",
-          "Motivation to solve challenging real-world problems in perception and robot intelligence",
-          "Willingness to learn Python or C++ and develop reliable research code",
-          "Willingness to read papers, run experiments, and communicate effectively with lab members",
         ],
       },
       {
@@ -1102,7 +1052,11 @@ window.raivData = {
         {
           title: "학부 연구생으로 참여시 고려할 점",
           paragraphs: [
-            "우리 연구실은 향후 대학원 진학을 진지하게 고려하고 있는 학생을 중심으로 학부연구생을 모집합니다.",
+            [
+              { text: "우리 연구실은 향후 " },
+              { text: "대학원 진학을 진지하게 고려하고 있는 학생(학부 3학년 1학기 이상 이수)", strong: true, accent: true },
+              { text: "을 중심으로 학부연구생을 모집합니다." },
+            ],
             "대학원 진학 시 본교에 진학할 계획인지, 타 대학에 진학할 계획인지는 중요하지 않습니다.",
             "단순히 연구실에서 새로운 기술을 경험해 보거나, 무엇인가를 배워보고 싶다는 목적만으로 참여하는 것은 권장하지 않습니다.",
             "연구실에서는 주어진 내용을 배우는 것보다, 스스로 연구하고 싶은 문제를 찾고 이를 해결해 나가는 과정이 더 중요합니다.",
@@ -1120,6 +1074,8 @@ window.raivData = {
             [
               { text: "협력기관 및 수행 중인 연구과제에 대한 자세한 내용은 " },
               { text: "Projects 페이지", href: "projects.html" },
+              { text: " 및 " },
+              { text: "Home 페이지", href: "index.html#partners" },
               { text: "에서 확인하실 수 있습니다." },
             ],
           ],

@@ -205,18 +205,19 @@
 
 .home-partners {
   padding: 0 0 64px;
-  border-top: 1px solid var(--line);
+  scroll-margin-top: 118px;
 }
 
 .home-partners-content {
   display: grid;
-  gap: 36px;
+  gap: 44px;
   padding: 56px 32px 0;
+  border-top: 1px solid var(--line);
 }
 
 .home-partner-group {
   display: grid;
-  gap: 22px;
+  gap: 20px;
 }
 
 .home-partner-group h2 {
@@ -241,13 +242,47 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 64px;
+  height: 56px;
 }
 
 .home-partner-logos img {
-  width: 100%;
-  height: 56px;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 40px;
   object-fit: contain;
+}
+
+.home-partner-recruiting {
+  margin-top: 0;
+}
+
+.home-partner-recruiting p {
+  min-width: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.home-partner-recruiting .text-link {
+  margin-left: 8px;
+  font-size: inherit;
+  white-space: nowrap;
+  text-decoration: none;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+}
+
+.home-partner-recruiting .text-link:hover,
+.home-partner-recruiting .text-link:focus-visible {
+  text-decoration: underline;
+}
+
+.home-partner-recruiting .text-link:focus-visible {
+  outline: 2px solid var(--teal-dark);
+  outline-offset: 5px;
 }
 
 @media (max-width: 1000px) {

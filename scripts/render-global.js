@@ -163,6 +163,20 @@
           });
           section.append(list);
         });
+        if (group.recruiting?.text && group.recruiting?.href) {
+          const recruiting = make("div", "home-partner-recruiting");
+          const message = make("p");
+          message.append(document.createTextNode("※ "));
+          appendRichText(message, Array.isArray(group.recruiting.text)
+            ? group.recruiting.text
+            : [{ text: group.recruiting.text }]);
+          message.append(
+            document.createTextNode(" "),
+            link(group.recruiting.label, group.recruiting.href, "text-link")
+          );
+          recruiting.append(message);
+          section.append(recruiting);
+        }
         target.append(section);
       });
     });
