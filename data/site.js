@@ -219,10 +219,12 @@ window.raivData = {
       rows: [
         // 지원기관 — 배열 하나가 한 줄입니다.
         [
+          { name: "과학기술정보통신부", src: "assets/공동연구기관/과기부.png" },          
+          { name: "산업통상부", src: "assets/공동연구기관/산업부.png" },          
+          { name: "교육부", src: "assets/공동연구기관/교육부.png" },          
           { name: "한국연구재단", src: "assets/공동연구기관/한국연구재단.png" },
-          { name: "산업통상부", src: "assets/공동연구기관/산업부.jpg" },          
           { name: "한국산업기술기획평가원 (KEIT)", src: "assets/공동연구기관/keit.png" },
-          { name: "교육부", src: "assets/공동연구기관/교육부.png" },
+          
         ],
       ],
     },
